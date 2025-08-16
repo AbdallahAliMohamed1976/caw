@@ -1,0 +1,101 @@
+.card {
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    transform: translate(-25%, 25%);
+
+}
+
+.tral {
+    border-radius: 10% !important;
+}
+
+
+.tra {
+    border-radius: 10% 0% 0% 0% !important;
+}
+
+.tra:hover {
+    box-shadow: 0px 0px 80px;
+}
+
+.tra2 {
+    border-radius: 0% 10% 0% 0% !important;
+}
+
+
+.tra2:hover {
+    box-shadow: 0px 0px 80px;
+}
+
+.tra3 {
+    border-radius: 0% 0% 0% 10% !important;
+}
+
+
+.tra3:hover {
+    box-shadow: 0px 0px 80px;
+}
+
+.tra4 {
+    border-radius: 0% 0% 10% 0% !important;
+}
+
+
+.tra4:hover {
+    box-shadow: 0px 0px 80px;
+}
+
+.img {
+    object-fit: fill;
+    width: 100%;
+    height: 100%;
+}
+
+.round {
+    border-radius: 0% 27% 5px 0%;
+}
+
+.round2 {
+    border-radius: 5px 0% 0px 22%;
+}
+
+
+.move {
+    animation-name: move;
+    animation-duration: 3s;
+    animation-delay: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    overflow: hidden;
+}
+
+@keyframes move {
+
+    20% {
+        border-radius: 0% 25% 0% 0%;
+    }
+
+    40% {
+        border-radius: 0% 0% 0% 22%;
+
+    }
+
+    60% {
+        border-radius: 25% 0% 0% 0%;
+
+
+    }
+
+       80% {
+        border-radius: 0% 0% 25% 0%;
+
+
+    }
+
+    100%{
+        border-radius: 25% 20% 25% 10%;
+
+    }
+
+}
